@@ -1,0 +1,857 @@
+{
+  "meta": {
+    "store": "Meridian Commerce",
+    "currency": "INR",
+    "locale": "en-IN",
+    "updatedAt": "2026-12-10T18:30:00+05:30",
+    "note": "Fictional sample data"
+  },
+  "user": {
+    "name": "Priya Verma",
+    "role": "Operations Manager",
+    "avatar": "assets/static/images/faces/2.jpg"
+  },
+  "monthly": [
+    {
+      "month": "2024-12",
+      "channels": {
+        "Online store": 800500,
+        "Marketplace": 460000,
+        "Retail": 312000
+      },
+      "orders": 818,
+      "visitors": 27008
+    },
+    {
+      "month": "2025-01",
+      "channels": {
+        "Online store": 677000,
+        "Marketplace": 383800,
+        "Retail": 283900
+      },
+      "orders": 703,
+      "visitors": 23855
+    },
+    {
+      "month": "2025-02",
+      "channels": {
+        "Online store": 661100,
+        "Marketplace": 367800,
+        "Retail": 279100
+      },
+      "orders": 608,
+      "visitors": 22526
+    },
+    {
+      "month": "2025-03",
+      "channels": {
+        "Online store": 781600,
+        "Marketplace": 446900,
+        "Retail": 225300
+      },
+      "orders": 701,
+      "visitors": 24028
+    },
+    {
+      "month": "2025-04",
+      "channels": {
+        "Online store": 773600,
+        "Marketplace": 466100,
+        "Retail": 299000
+      },
+      "orders": 774,
+      "visitors": 28504
+    },
+    {
+      "month": "2025-05",
+      "channels": {
+        "Online store": 798100,
+        "Marketplace": 463000,
+        "Retail": 278100
+      },
+      "orders": 787,
+      "visitors": 25674
+    },
+    {
+      "month": "2025-06",
+      "channels": {
+        "Online store": 819000,
+        "Marketplace": 450600,
+        "Retail": 298300
+      },
+      "orders": 817,
+      "visitors": 30857
+    },
+    {
+      "month": "2025-07",
+      "channels": {
+        "Online store": 850200,
+        "Marketplace": 442400,
+        "Retail": 279500
+      },
+      "orders": 788,
+      "visitors": 25680
+    },
+    {
+      "month": "2025-08",
+      "channels": {
+        "Online store": 879200,
+        "Marketplace": 508800,
+        "Retail": 309400
+      },
+      "orders": 804,
+      "visitors": 28762
+    },
+    {
+      "month": "2025-09",
+      "channels": {
+        "Online store": 916900,
+        "Marketplace": 524000,
+        "Retail": 284200
+      },
+      "orders": 814,
+      "visitors": 28759
+    },
+    {
+      "month": "2025-10",
+      "channels": {
+        "Online store": 1035800,
+        "Marketplace": 573800,
+        "Retail": 433000
+      },
+      "orders": 960,
+      "visitors": 35273
+    },
+    {
+      "month": "2025-11",
+      "channels": {
+        "Online store": 1055800,
+        "Marketplace": 616700,
+        "Retail": 429300
+      },
+      "orders": 987,
+      "visitors": 32271
+    },
+    {
+      "month": "2025-12",
+      "channels": {
+        "Online store": 1046700,
+        "Marketplace": 594700,
+        "Retail": 376100
+      },
+      "orders": 970,
+      "visitors": 31658
+    },
+    {
+      "month": "2026-01",
+      "channels": {
+        "Online store": 912400,
+        "Marketplace": 509300,
+        "Retail": 236000
+      },
+      "orders": 811,
+      "visitors": 25899
+    },
+    {
+      "month": "2026-02",
+      "channels": {
+        "Online store": 864100,
+        "Marketplace": 466000,
+        "Retail": 264000
+      },
+      "orders": 725,
+      "visitors": 22256
+    },
+    {
+      "month": "2026-03",
+      "channels": {
+        "Online store": 929200,
+        "Marketplace": 521200,
+        "Retail": 325800
+      },
+      "orders": 931,
+      "visitors": 31353
+    },
+    {
+      "month": "2026-04",
+      "channels": {
+        "Online store": 886600,
+        "Marketplace": 459800,
+        "Retail": 402200
+      },
+      "orders": 820,
+      "visitors": 30331
+    },
+    {
+      "month": "2026-05",
+      "channels": {
+        "Online store": 983900,
+        "Marketplace": 570600,
+        "Retail": 325100
+      },
+      "orders": 976,
+      "visitors": 32980
+    },
+    {
+      "month": "2026-06",
+      "channels": {
+        "Online store": 1037100,
+        "Marketplace": 564400,
+        "Retail": 274000
+      },
+      "orders": 868,
+      "visitors": 30750
+    },
+    {
+      "month": "2026-07",
+      "channels": {
+        "Online store": 1001800,
+        "Marketplace": 584300,
+        "Retail": 334800
+      },
+      "orders": 878,
+      "visitors": 32270
+    },
+    {
+      "month": "2026-08",
+      "channels": {
+        "Online store": 1021700,
+        "Marketplace": 540100,
+        "Retail": 426400
+      },
+      "orders": 971,
+      "visitors": 31615
+    },
+    {
+      "month": "2026-09",
+      "channels": {
+        "Online store": 1005500,
+        "Marketplace": 564700,
+        "Retail": 439700
+      },
+      "orders": 999,
+      "visitors": 32721
+    },
+    {
+      "month": "2026-10",
+      "channels": {
+        "Online store": 1315100,
+        "Marketplace": 694100,
+        "Retail": 419700
+      },
+      "orders": 1164,
+      "visitors": 37058
+    },
+    {
+      "month": "2026-11",
+      "channels": {
+        "Online store": 1335700,
+        "Marketplace": 720900,
+        "Retail": 354600
+      },
+      "orders": 1115,
+      "visitors": 34431
+    }
+  ],
+  "orders": [
+    {
+      "id": "MC-10480",
+      "date": "2026-12-10",
+      "customer": "Vivaan Rao",
+      "city": "Bengaluru",
+      "channel": "Marketplace",
+      "product": "Canvas Weekender",
+      "quantity": 2,
+      "amount": 7998,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10479",
+      "date": "2026-12-10",
+      "customer": "Ananya Iyer",
+      "city": "Bengaluru",
+      "channel": "Online store",
+      "product": "Linen Field Shirt",
+      "quantity": 2,
+      "amount": 4398,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10478",
+      "date": "2026-12-10",
+      "customer": "Isha Nair",
+      "city": "Mumbai",
+      "channel": "Online store",
+      "product": "Canvas Weekender",
+      "quantity": 1,
+      "amount": 3999,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10477",
+      "date": "2026-12-09",
+      "customer": "Arjun Menon",
+      "city": "Bengaluru",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 2,
+      "amount": 4998,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10476",
+      "date": "2026-12-09",
+      "customer": "Ananya Iyer",
+      "city": "Kolkata",
+      "channel": "Online store",
+      "product": "Pour-over Kit",
+      "quantity": 1,
+      "amount": 1799,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10475",
+      "date": "2026-12-09",
+      "customer": "Sara Khan",
+      "city": "Hyderabad",
+      "channel": "Marketplace",
+      "product": "Linen Field Shirt",
+      "quantity": 1,
+      "amount": 2199,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10474",
+      "date": "2026-12-08",
+      "customer": "Meera Joshi",
+      "city": "Kochi",
+      "channel": "Marketplace",
+      "product": "Trail Daypack 22L",
+      "quantity": 1,
+      "amount": 2499,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10473",
+      "date": "2026-12-08",
+      "customer": "Diya Patel",
+      "city": "Hyderabad",
+      "channel": "Retail",
+      "product": "Merino Crew Socks",
+      "quantity": 1,
+      "amount": 599,
+      "status": "Pending"
+    },
+    {
+      "id": "MC-10472",
+      "date": "2026-12-08",
+      "customer": "Arjun Menon",
+      "city": "Mumbai",
+      "channel": "Online store",
+      "product": "Merino Crew Socks",
+      "quantity": 2,
+      "amount": 1198,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10471",
+      "date": "2026-12-07",
+      "customer": "Tara Bose",
+      "city": "Mumbai",
+      "channel": "Marketplace",
+      "product": "Pour-over Kit",
+      "quantity": 1,
+      "amount": 1799,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10470",
+      "date": "2026-12-07",
+      "customer": "Tara Bose",
+      "city": "Chennai",
+      "channel": "Marketplace",
+      "product": "Merino Crew Socks",
+      "quantity": 3,
+      "amount": 1797,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10469",
+      "date": "2026-12-07",
+      "customer": "Ananya Iyer",
+      "city": "Hyderabad",
+      "channel": "Retail",
+      "product": "Merino Crew Socks",
+      "quantity": 1,
+      "amount": 599,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10468",
+      "date": "2026-12-06",
+      "customer": "Ananya Iyer",
+      "city": "Kolkata",
+      "channel": "Retail",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 2,
+      "amount": 1798,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10467",
+      "date": "2026-12-06",
+      "customer": "Meera Joshi",
+      "city": "Hyderabad",
+      "channel": "Retail",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 1,
+      "amount": 899,
+      "status": "Refunded"
+    },
+    {
+      "id": "MC-10466",
+      "date": "2026-12-06",
+      "customer": "Meera Joshi",
+      "city": "Chennai",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 1,
+      "amount": 2499,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10465",
+      "date": "2026-12-05",
+      "customer": "Meera Joshi",
+      "city": "Hyderabad",
+      "channel": "Online store",
+      "product": "Linen Field Shirt",
+      "quantity": 2,
+      "amount": 4398,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10464",
+      "date": "2026-12-05",
+      "customer": "Ananya Iyer",
+      "city": "Kochi",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 1,
+      "amount": 2499,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10463",
+      "date": "2026-12-05",
+      "customer": "Sara Khan",
+      "city": "Mumbai",
+      "channel": "Marketplace",
+      "product": "Merino Crew Socks",
+      "quantity": 1,
+      "amount": 599,
+      "status": "Paid"
+    },
+    {
+      "id": "MC-10462",
+      "date": "2026-12-04",
+      "customer": "Neel Gupta",
+      "city": "Bengaluru",
+      "channel": "Marketplace",
+      "product": "Linen Field Shirt",
+      "quantity": 1,
+      "amount": 2199,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10461",
+      "date": "2026-12-04",
+      "customer": "Kabir Mehta",
+      "city": "Kolkata",
+      "channel": "Retail",
+      "product": "Linen Field Shirt",
+      "quantity": 1,
+      "amount": 2199,
+      "status": "Paid"
+    },
+    {
+      "id": "MC-10460",
+      "date": "2026-12-04",
+      "customer": "Meera Joshi",
+      "city": "Kolkata",
+      "channel": "Retail",
+      "product": "Merino Crew Socks",
+      "quantity": 1,
+      "amount": 599,
+      "status": "Shipped"
+    },
+    {
+      "id": "MC-10459",
+      "date": "2026-12-03",
+      "customer": "Kabir Mehta",
+      "city": "Delhi",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 3,
+      "amount": 7497,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10458",
+      "date": "2026-12-03",
+      "customer": "Neel Gupta",
+      "city": "Delhi",
+      "channel": "Marketplace",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 2,
+      "amount": 1798,
+      "status": "Paid"
+    },
+    {
+      "id": "MC-10457",
+      "date": "2026-12-03",
+      "customer": "Kabir Mehta",
+      "city": "Delhi",
+      "channel": "Online store",
+      "product": "Pour-over Kit",
+      "quantity": 2,
+      "amount": 3598,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10456",
+      "date": "2026-12-02",
+      "customer": "Arjun Menon",
+      "city": "Delhi",
+      "channel": "Marketplace",
+      "product": "Trail Daypack 22L",
+      "quantity": 3,
+      "amount": 7497,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10455",
+      "date": "2026-12-02",
+      "customer": "Rohan Das",
+      "city": "Pune",
+      "channel": "Online store",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 1,
+      "amount": 899,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10454",
+      "date": "2026-12-02",
+      "customer": "Rohan Das",
+      "city": "Kolkata",
+      "channel": "Online store",
+      "product": "Pour-over Kit",
+      "quantity": 1,
+      "amount": 1799,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10453",
+      "date": "2026-12-01",
+      "customer": "Meera Joshi",
+      "city": "Kolkata",
+      "channel": "Marketplace",
+      "product": "Trail Daypack 22L",
+      "quantity": 3,
+      "amount": 7497,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10452",
+      "date": "2026-12-01",
+      "customer": "Arjun Menon",
+      "city": "Mumbai",
+      "channel": "Marketplace",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 2,
+      "amount": 1798,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10451",
+      "date": "2026-12-01",
+      "customer": "Kabir Mehta",
+      "city": "Delhi",
+      "channel": "Online store",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 2,
+      "amount": 1798,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10450",
+      "date": "2026-11-30",
+      "customer": "Arjun Menon",
+      "city": "Mumbai",
+      "channel": "Online store",
+      "product": "Canvas Weekender",
+      "quantity": 2,
+      "amount": 7998,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10449",
+      "date": "2026-11-30",
+      "customer": "Arjun Menon",
+      "city": "Kochi",
+      "channel": "Online store",
+      "product": "Linen Field Shirt",
+      "quantity": 2,
+      "amount": 4398,
+      "status": "Refunded"
+    },
+    {
+      "id": "MC-10448",
+      "date": "2026-11-30",
+      "customer": "Ananya Iyer",
+      "city": "Chennai",
+      "channel": "Online store",
+      "product": "Pour-over Kit",
+      "quantity": 1,
+      "amount": 1799,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10447",
+      "date": "2026-11-29",
+      "customer": "Arjun Menon",
+      "city": "Mumbai",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 2,
+      "amount": 4998,
+      "status": "Paid"
+    },
+    {
+      "id": "MC-10446",
+      "date": "2026-11-29",
+      "customer": "Sara Khan",
+      "city": "Pune",
+      "channel": "Retail",
+      "product": "Canvas Weekender",
+      "quantity": 1,
+      "amount": 3999,
+      "status": "Refunded"
+    },
+    {
+      "id": "MC-10445",
+      "date": "2026-11-29",
+      "customer": "Arjun Menon",
+      "city": "Kochi",
+      "channel": "Marketplace",
+      "product": "Merino Crew Socks",
+      "quantity": 2,
+      "amount": 1198,
+      "status": "Refunded"
+    },
+    {
+      "id": "MC-10444",
+      "date": "2026-11-28",
+      "customer": "Rohan Das",
+      "city": "Pune",
+      "channel": "Marketplace",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 3,
+      "amount": 2697,
+      "status": "Refunded"
+    },
+    {
+      "id": "MC-10443",
+      "date": "2026-11-28",
+      "customer": "Vivaan Rao",
+      "city": "Kochi",
+      "channel": "Online store",
+      "product": "Insulated Bottle 750ml",
+      "quantity": 2,
+      "amount": 1798,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10442",
+      "date": "2026-11-28",
+      "customer": "Vivaan Rao",
+      "city": "Bengaluru",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 3,
+      "amount": 7497,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10441",
+      "date": "2026-11-27",
+      "customer": "Kabir Mehta",
+      "city": "Hyderabad",
+      "channel": "Online store",
+      "product": "Linen Field Shirt",
+      "quantity": 1,
+      "amount": 2199,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10440",
+      "date": "2026-11-27",
+      "customer": "Ananya Iyer",
+      "city": "Bengaluru",
+      "channel": "Marketplace",
+      "product": "Merino Crew Socks",
+      "quantity": 1,
+      "amount": 599,
+      "status": "Paid"
+    },
+    {
+      "id": "MC-10439",
+      "date": "2026-11-27",
+      "customer": "Kabir Mehta",
+      "city": "Kolkata",
+      "channel": "Marketplace",
+      "product": "Canvas Weekender",
+      "quantity": 1,
+      "amount": 3999,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10438",
+      "date": "2026-11-26",
+      "customer": "Ananya Iyer",
+      "city": "Hyderabad",
+      "channel": "Online store",
+      "product": "Canvas Weekender",
+      "quantity": 1,
+      "amount": 3999,
+      "status": "Shipped"
+    },
+    {
+      "id": "MC-10437",
+      "date": "2026-11-26",
+      "customer": "Aarav Sharma",
+      "city": "Hyderabad",
+      "channel": "Marketplace",
+      "product": "Trail Daypack 22L",
+      "quantity": 3,
+      "amount": 7497,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10436",
+      "date": "2026-11-26",
+      "customer": "Vivaan Rao",
+      "city": "Hyderabad",
+      "channel": "Marketplace",
+      "product": "Canvas Weekender",
+      "quantity": 2,
+      "amount": 7998,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10435",
+      "date": "2026-11-25",
+      "customer": "Diya Patel",
+      "city": "Bengaluru",
+      "channel": "Online store",
+      "product": "Pour-over Kit",
+      "quantity": 1,
+      "amount": 1799,
+      "status": "Refunded"
+    },
+    {
+      "id": "MC-10434",
+      "date": "2026-11-25",
+      "customer": "Rohan Das",
+      "city": "Mumbai",
+      "channel": "Online store",
+      "product": "Trail Daypack 22L",
+      "quantity": 1,
+      "amount": 2499,
+      "status": "Delivered"
+    },
+    {
+      "id": "MC-10433",
+      "date": "2026-11-25",
+      "customer": "Neel Gupta",
+      "city": "Chennai",
+      "channel": "Marketplace",
+      "product": "Merino Crew Socks",
+      "quantity": 1,
+      "amount": 599,
+      "status": "Shipped"
+    }
+  ],
+  "products": [
+    {
+      "name": "Trail Daypack 22L",
+      "category": "Bags",
+      "price": 2499,
+      "unitsSold": 412,
+      "stock": 64
+    },
+    {
+      "name": "Insulated Bottle 750ml",
+      "category": "Drinkware",
+      "price": 899,
+      "unitsSold": 988,
+      "stock": 230
+    },
+    {
+      "name": "Merino Crew Socks",
+      "category": "Apparel",
+      "price": 599,
+      "unitsSold": 1204,
+      "stock": 18
+    },
+    {
+      "name": "Canvas Weekender",
+      "category": "Bags",
+      "price": 3999,
+      "unitsSold": 187,
+      "stock": 41
+    },
+    {
+      "name": "Pour-over Kit",
+      "category": "Kitchen",
+      "price": 1799,
+      "unitsSold": 265,
+      "stock": 0
+    },
+    {
+      "name": "Linen Field Shirt",
+      "category": "Apparel",
+      "price": 2199,
+      "unitsSold": 233,
+      "stock": 97
+    }
+  ],
+  "activity": [
+    {
+      "type": "order",
+      "text": "Order MC-10480 received",
+      "time": "2026-12-10T18:12:00+05:30"
+    },
+    {
+      "type": "stock",
+      "text": "Pour-over Kit is out of stock",
+      "time": "2026-12-10T15:40:00+05:30"
+    },
+    {
+      "type": "stock",
+      "text": "Merino Crew Socks fell below 25 units",
+      "time": "2026-12-10T11:05:00+05:30"
+    },
+    {
+      "type": "refund",
+      "text": "Refund issued to a marketplace customer",
+      "time": "2026-12-09T17:22:00+05:30"
+    },
+    {
+      "type": "order",
+      "text": "Retail orders synced from the Pune store",
+      "time": "2026-12-09T09:00:00+05:30"
+    }
+  ]
+}
