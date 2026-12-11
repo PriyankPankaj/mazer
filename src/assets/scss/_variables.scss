@@ -28,7 +28,7 @@ $theme-colors-light: (
 $alert-colors: (
     primary: (
         text-color: #fff,
-        background-color: #435ebe
+        background-color: #0f766e
     ),
     secondary: (
         text-color: #383d41,
@@ -95,7 +95,7 @@ $btn-colors: (
 //
 // Settings for the `<body>` element.
 
-$body-bg: #f2f7ff !default;
+$body-bg: #f3f7f6 !default;
 $body-color: #607080 !default;
 $body-text-align: null !default;
 
@@ -128,7 +128,7 @@ $grays: (
 ) !default;
 // fusv-enable
 
-$blue:    #435ebe !default;
+$blue:    #0f766e !default; // Meridian teal
 $indigo:  #6610f2 !default;
 $purple:  #6f42c1 !default;
 $pink:    #d63384 !default;
@@ -178,7 +178,7 @@ $sidebar-submenu-hover-color:   $primary !default;
 
 // Pages
 $page-auth-bg:   $white !default;
-$page-auth-right-bg:   linear-gradient(90deg, #2d499d,#3f5491) !default;
+$page-auth-right-bg:   linear-gradient(90deg, #115e59, #0f766e) !default;
 $page-error-bg:  #ebf3ff !default;
 
 // Divider
