@@ -9,6 +9,25 @@
     "icon": "grid-fill"
   },
   {
+    "name": "Revenue",
+    "url": "index.html#revenue",
+    "icon": "bar-chart-fill"
+  },
+  {
+    "name": "Orders",
+    "url": "index.html#orders",
+    "icon": "bag-fill"
+  },
+  {
+    "name": "Products",
+    "url": "index.html#products",
+    "icon": "box-seam-fill"
+  },
+  {
+    "name": "Template reference",
+    "isTitle": true
+  },
+  {
     "name": "Components",
     "key": "component",
     "icon": "stack",
@@ -327,14 +346,14 @@
         "name": "JS Vector Map",
         "url": "ui-map-jsvectormap.html"
       },
-			{
-				"name": "Leaflet Map",
-				"url": "ui-map-leaflet.html"
-			},
-			{
-				"name": "OpenLayers Map",
-				"url": "ui-map-openlayers.html"
-			}
+      {
+        "name": "Leaflet Map",
+        "url": "ui-map-leaflet.html"
+      },
+      {
+        "name": "OpenLayers Map",
+        "url": "ui-map-openlayers.html"
+      }
     ]
   },
   {

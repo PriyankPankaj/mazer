@@ -217,3 +217,5 @@
         max-height: 0;
     }
 }
+// Meridian wordmark is wider than tall, so size it by height
+.sidebar-wrapper .sidebar-header .logo img { height: 2rem; }
